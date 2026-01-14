@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  color: white;
+}
+
+/* ANALOG CLOCK */
+
+.analog-clock {
+  width: 240px;
+  height: 240px;
+  background: white;
+  border-radius: 50%;
+  position: relative;
+}
+
+/* Numbers around clock */
+
+.numbers span {
+  position: absolute;
+  inset: 15px;
+  text-align: center;
+  transform: rotate(calc(30deg * var(--i)));
+  font-size: 14px;
+  font-weight: bold;
+  color: black;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  pointer-events: none;
+}
+
+/* Hands */
+
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom;
+  transform: translateX(-50%);
+}
+
+.hour {
+  width: 6px;
+  height: 60px;
+  background: black;
+}
+
+.minute {
+  width: 4px;
+  height: 85px;
+  background: black;
+}
+
+.second {
+  width: 2px;
+  height: 100px;
+  background: red;
+}
+
+.center-dot {
+  width: 12px;
+  height: 12px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* DIGITAL */
+
+.digital .time {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.digital .day {
+  font-size: 24px;
+  letter-spacing: 3px;
+  margin-top: 5px;
+}
+
+.digital .date {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.digital .date span {
+  background: #222;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+}
